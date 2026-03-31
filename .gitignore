@@ -1,0 +1,87 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+ENV/
+
+# Django stuff
+
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Static files (if you collectstatic)
+
+staticfiles/
+
+# Environment variables
+
+.env
+.env.*
+
+# VS Code
+
+.vscode/
+
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Migrations (optional - usually keep them)
+
+# */migrations/*
+
+# !*/migrations/**init**.py
+
+# mypy
+
+.mypy_cache/
+
+# cache
+
+.cache/
+
+# logs
+
+*.log
+
+# secrets (important!)
+
+*.pem
+*.key
